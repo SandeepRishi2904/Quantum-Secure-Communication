@@ -243,26 +243,21 @@ AES_KEY_SIZE = 32  # 256 bits
 - [ ] Multi-device support
 - [ ] Blockchain audit trail
 
-## 📝 License
-
-MIT License - See LICENSE file for details
-
 ## 👥 Contributors
 
-- Your Team Name
+- Sandeep Rishi J B
+- Rishikesh C
+- Rithish Anto A
+- Shivam Kumar M
 
 ## 🆘 Support
 
 For issues and questions:
 - Create an issue on GitHub
-- Email: support@yourproject.com
+- Email: jbsandeeprishi@gmail.com
 
 ## 🙏 Acknowledgments
 
 - DeepFace library for face recognition
 - Qiskit for quantum computing inspiration
 - FastAPI and Streamlit teams
-
----
-
-**⚠️ DISCLAIMER:** This is a research/educational project. For production use, consult security experts and use certified quantum hardware.
